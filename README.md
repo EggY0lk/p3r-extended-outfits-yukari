@@ -73,7 +73,7 @@ p3rpc.essentials
 
 ## In-game screenshot
 
-![Yukari costume menu with CF-registered outfits](screenshots/yukari-costume-menu.jpg)
+![Yukari costume menu with CF-registered outfits](screenshots/yukari-costume-menu.png)
 
 ## License notice
 
