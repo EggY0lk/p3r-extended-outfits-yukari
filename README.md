@@ -71,11 +71,6 @@ p3rpc.essentials
 
 ![Yukari costume menu with CF-registered outfits](screenshots/yukari-costume-menu.jpg)
 
-## Not included
-
-- **Player EO_304, EO_305, EO_307** — broken meshes (no texture, falls back to default uniform, crashes respectively). Excluded entirely.
-- **Mitsuru, Akihiko, Aigis, Ken, Koromaru, Metis** — untested, not included.
-
 ## License notice
 
 This repo contains **none** of Saitsu's Extended Outfits mod files (CC BY-NC-ND 4.0). The `config.yaml` files are original works that reference game mesh paths — they do not include, modify, or distribute any of Saitsu's assets. This repo is not affiliated with or endorsed by Saitsu. **No derivative works of Saitsu's mod are created or distributed.**
