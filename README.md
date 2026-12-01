@@ -86,7 +86,7 @@ p3rpc.essentials
 
 ### Yukari Summer Festival Yukata
 
-![Yukari Summer Festival Yukata](screenshots/yukari-summer-festival-yukata.png)
+![Yukari Summer Festival Yukata](screenshots/yukari-summer-festival-yukata.jpg)
 
 **Note:** New Year's Kimono works out of the box for the author.
 
