@@ -1,6 +1,6 @@
 # Extended Outfits - Yukari Fix (config.yaml for Costume Framework)
 
-> **Credits:** The Extended Outfits mod is by Saitsu, linked at https://gamebanana.com/mods/497730, licensed CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). This repo contains none of that mod's files — no `.utoc`, `.ucas`, `.pak`, `.uasset`, `.uexp`, or `.ubulk` files are included. This repo is not affiliated with or endorsed by Saitsu.
+> **Credits:** The Extended Outfits mod is by Saitsu, linked at https://gamebanana.com/mods/497730, licensed CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). This repo contains none of that mod's files, and is not affiliated with or endorsed by Saitsu.
 
 ## What it is
 
