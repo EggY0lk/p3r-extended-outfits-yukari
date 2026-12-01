@@ -6,6 +6,8 @@
 
 **Overlay config:** Config.yaml files for Costume Framework overlay implemented directly with Hermes Agent (Nous Research), powered by **nvidia/nemotron-3.5-super-vl-120b-a12b** (provider: NVIDIA).
 
+**Asset reference:** Outfit names and mesh paths verified using the [Amicitia Wiki — P3R/Player/PC0002](https://amicitia.miraheze.org/wiki/Persona_3_Reload/Player/PC0002).
+
 ## What it is
 
 Extended Outfits for Persona 3 Reload (Episode Aigis patch) stopped loading its Yukari outfits after the game was updated to Episode Aigis. This repo provides `config.yaml` files for Costume Framework that re-register the working Yukari outfits with their correct mesh paths, without modifying the original mod archives.
