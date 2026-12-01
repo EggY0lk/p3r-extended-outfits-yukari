@@ -10,6 +10,10 @@
 
 Extended Outfits for Persona 3 Reload (Episode Aigis patch) stopped loading its Yukari outfits after the game was updated to Episode Aigis. This repo provides `config.yaml` files for Costume Framework that re-register the working Yukari outfits with their correct mesh paths, without modifying the original mod archives.
 
+## How it works
+
+This is a **workaround**, not a replacement. Costume Framework registers new costume entries through its `config.yaml` system — it cannot override or replace Saitsu's original mod entries directly due to technical limitations. Both the original mod and this overlay register their costumes independently, which is why duplicates may appear for costumes that exist in both. The overlay **adds** Extended Outfits costumes via Costume Framework rather than replacing them.
+
 ## Requirements
 
 - The original **Extended Outfits** mod by Saitsu, Tekka, DniweTamp, installed unmodified from GameBanana (https://gamebanana.com/mods/497730)
