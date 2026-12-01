@@ -73,7 +73,19 @@ p3rpc.essentials
 
 ## In-game screenshot
 
-![Yukari costume menu with CF-registered outfits](screenshots/yukari-costume-menu.png)
+### Yukari Dorm Kitchen Apron
+
+![Yukari Dorm Kitchen Apron](screenshots/yukari-dorm-kitchen-apron.png)
+
+### Yukari Hotel Yukata
+
+![Yukari Hotel Yukata](screenshots/yukari-hotel-yukata.png)
+
+### Yukari Summer Festival Yukata
+
+![Yukari Summer Festival Yukata](screenshots/yukari-summer-festival-yukata.png)
+
+**Note:** New Year's Kimono works out of the box for the author.
 
 ## License notice
 
