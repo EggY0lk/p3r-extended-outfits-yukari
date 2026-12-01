@@ -67,6 +67,10 @@ p3rpc.essentials
 | Yukari — Hotel Yukata | `Yukari/EO_355` | `/Game/Xrd777/Characters/Player/PC0002/Models/SK_PC0002_C355.uasset` |
 | Yukari — Summer Festival Yukata | `Yukari/EO_356` | `/Game/Xrd777/Characters/Player/PC0002/Models/SK_PC0002_C356.uasset` |
 
+## In-game screenshot
+
+![Yukari costume menu with CF-registered outfits](screenshots/yukari-costume-menu.jpg)
+
 ## Not included
 
 - **Player EO_304, EO_305, EO_307** — broken meshes (no texture, falls back to default uniform, crashes respectively). Excluded entirely.
