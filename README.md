@@ -13,7 +13,7 @@ Extended Outfits for Persona 3 Reload (Episode Aigis patch) stopped loading its 
 ## Requirements
 
 - The original **Extended Outfits** mod by Saitsu, installed unmodified from GameBanana (https://gamebanana.com/mods/497730)
-- **Costume Framework** by RyoTune (https://github.com/RyoTune/P3R.CostumeFramework, tested with v1.12.1, unpatched) — includes UTOC Stream Emulator
+- **Costume Framework** by RyoTune (https://github.com/RyoTune/P3R.CostumeFramework, tested with v1.12.1) — includes UTOC Stream Emulator
 - **Unreal Essentials**
 - **p3rpc.essentials**
 - **FileEmulationFramework**
