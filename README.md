@@ -20,7 +20,7 @@ Extended Outfits for Persona 3 Reload (Episode Aigis patch) stopped loading its 
 
 ## Tested Environment
 
-- **Game:** Persona 3 Reload: Episode Aigis patch (Episode Aigis update)
+- **Game:** Persona 3 Reload: Episode Aigis patch (Steam version)
 - **Costume Framework:** v1.12.1 (unpatched)
 - **Unreal Essentials:** latest (includes UTOC Stream Emulator)
 - **p3rpc.essentials:** latest
