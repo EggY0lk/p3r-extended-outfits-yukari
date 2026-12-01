@@ -34,9 +34,9 @@ Install these via Reloaded-II:
 - **p3rpc.essentials**
 - **FileEmulationFramework**
 
-### Step 3: Copy config.yaml files into the original mod
+### Step 3: Copy config.yaml files and ModConfig.json into the original mod
 
-Copy the config.yaml files from this repo's `ModFolder/p3r.skins.extendedoutfits/` into your installed original mod at:
+Copy the config.yaml files and ModConfig.json from this repo's `ModFolder/p3r.skins.extendedoutfits/` into your installed original mod at:
 
 `Mods\p3r.skins.extendedoutfits\UnrealEssentials\P3R\Content\Costumes\`
 
@@ -44,6 +44,9 @@ Copy these folders:
 - `Yukari/EO_Apron/config.yaml` → `Mods\p3r.skins.extendedoutfits\UnrealEssentials\P3R\Content\Costumes\Yukari\EO_Apron\config.yaml`
 - `Yukari/EO_355/config.yaml` → `Mods\p3r.skins.extendedoutfits\UnrealEssentials\P3R\Content\Costumes\Yukari\EO_355\config.yaml`
 - `Yukari/EO_356/config.yaml` → `Mods\p3r.skins.extendedoutfits\UnrealEssentials\P3R\Content\Costumes\Yukari\EO_356\config.yaml`
+
+Also copy the top-level `ModConfig.json`:
+- `ModConfig.json` → `Mods\p3r.skins.extendedoutfits\ModConfig.json`
 
 Keep Saitsu's original `.utoc`/.ucas/.pak archive files unchanged — do not delete, rename, or modify them. The `config.yaml` files only reference mesh paths; they don't replace the archives.
 
