@@ -108,6 +108,27 @@ p3rpc.essentials
 
 **Note:** Summer Festival Yukata (C356) appears visually identical to Shrine Festival Yukata (C156) for the author — both show the same mesh in-game. This may indicate C356 shares the same visual as C156 or they overlap. (C156 is Shrine Festival Yukata; C159 is Dorm Apron.)
 
+## ModConfig.json Changes
+
+The `ModConfig.json` in this repo differs from Saitsu's original `p3r.skins.extendedoutfits` archive version in three ways:
+
+1. **`ModDependencies`** — Added `P3R.CostumeFramework`:
+   - Original: `["p3rpc.essentials"]`
+   - Repo: `["p3rpc.essentials", "P3R.CostumeFramework"]`
+   - This is the critical change. Costume Framework only scans `<mod>\UnrealEssentials\P3R\Content\Costumes\<Character>\<Name>\config.yaml` from mods that list `P3R.CostumeFramework` as a dependency. Without this dependency, CF never scans this mod's costume folder, so no costumes are registered.
+
+2. **`ModDependencies` entries** — Added `p3rpc.skins.universalskeletonfix`, `BGME.BattleThemes`, `BGME.Framework.API`, `BGME.Framework.P3R`, `p3rpc.asyncassetloader`, `p3rpc.nativetypes`, `Ryo.Reloaded`, `Unreal.UE4SS.Reloaded`, `Unreal.AtlusScript.Reloaded`, `Unreal.ObjectsEmitter.Reloaded`, `UE.Toolkit.Reloaded`, `SharedScans.Reloaded`, `P3R.UEToolkit` — listed for completeness/mod compatibility.
+
+3. **`IgnoreRegexes` and `IncludeRegexes`** — Added to control which files are loaded:
+   - `IgnoreRegexes: [".*\\.json"]` — ignores all JSON files by default
+   - `IncludeRegexes: ["\\.deps\\.json", "\\.runtimeconfig\\.json", "ModConfig\\.json"]` — explicitly allows these JSON files through
+
+All other fields (ModId, ModName, ModAuthor, ModVersion, ModDescription, ModIcon, Tags, CanUnload, HasExports, IsLibrary, ReleaseMetadataFileName, PluginData.GameBanana, SupportedAppId, ProjectUrl) remain unchanged from Saitsu's original.
+
+## Known Issues and Tasks
+
+See [`KNOWN_BUGS_AND_TODO.md`](KNOWN_BUGS_AND_TODO.md) for known bugs (duplicate entries, C159 skeleton/materials missing, C356 appearing identical to C156) and planned additions (Player, Stupei, Mitsuru, Akihiko, Aigis, Ken/Koromaru/Metis costumes).
+
 ## License notice
 
 This repo contains **none** of Saitsu, Tekka, DniweTamp's Extended Outfits mod files (CC BY-NC-ND 4.0). The `config.yaml` files are original works that reference game mesh paths — they do not include, modify, or distribute any of Saitsu, Tekka, DniweTamp's assets. This repo is not affiliated with or endorsed by Saitsu, Tekka, DniweTamp. **No derivative works of Saitsu, Tekka, DniweTamp's mod are created or distributed.**
