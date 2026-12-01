@@ -88,7 +88,7 @@ p3rpc.essentials
 
 ![Yukari Summer Festival Yukata](screenshots/yukari-summer-festival-yukata.jpg)
 
-**Note:** New Year's Kimono works out of the box for the author.
+**Note:** Summer Festival Yukata (C356) appears visually identical to Shrine Festival Yukata (C156) for the author — both show the same mesh in-game. This may indicate C356 shares the same visual as C156 or they overlap.
 
 ## License notice
 
