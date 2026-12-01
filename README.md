@@ -104,7 +104,7 @@ p3rpc.essentials
 
 ![Full costume menu screenshot](https://github.com/EggY0lk/p3r-extended-outfits-yukari/blob/master/screenshots/yukari-costume-menu.png)
 
-**Note:** Summer Festival Yukata (C356) appears visually identical to Shrine Festival Yukata (C156) for the author — both show the same mesh in-game. This may indicate C356 shares the same visual as C156 or they overlap.
+**Note:** Summer Festival Yukata (C356) appears visually identical to Shrine Festival Yukata (C156) for the author — both show the same mesh in-game. This may indicate C356 shares the same visual as C156 or they overlap. (C156 is Shrine Festival Yukata; C159 is Dorm Apron.)
 
 ## License notice
 
