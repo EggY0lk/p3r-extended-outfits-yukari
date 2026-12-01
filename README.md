@@ -2,7 +2,7 @@
 
 ## Credits
 
-**Original mod:** Extended Outfits is developed by Saitsu. Source: <https://gamebanana.com/mods/497730>, licensed CC BY-NC-ND 4.0. This repo contains none of that mod's files — no `.utoc`, `.ucas`, `.pak`, `.uasset`, `.uexp`, or `.ubulk` files are included. This repo is not affiliated with or endorsed by Saitsu.
+**Original mod:** Extended Outfits is developed by Saitsu, Tekka, DniweTamp. Source: <https://gamebanana.com/mods/497730>, licensed CC BY-NC-ND 4.0. This repo contains none of that mod's files — no `.utoc`, `.ucas`, `.pak`, `.uasset`, `.uexp`, or `.ubulk` files are included. This repo is not affiliated with or endorsed by Saitsu, Tekka, DniweTamp.
 
 **Overlay config:** Config.yaml files for Costume Framework overlay implemented directly with Hermes Agent (Nous Research), powered by **nvidia/nemotron-3.5-super-vl-120b-a12b** (provider: NVIDIA).
 
@@ -12,7 +12,7 @@ Extended Outfits for Persona 3 Reload (Episode Aigis patch) stopped loading its 
 
 ## Requirements
 
-- The original **Extended Outfits** mod by Saitsu, installed unmodified from GameBanana (https://gamebanana.com/mods/497730)
+- The original **Extended Outfits** mod by Saitsu, Tekka, DniweTamp, installed unmodified from GameBanana (https://gamebanana.com/mods/497730)
 - **Costume Framework** by RyoTune (https://github.com/RyoTune/P3R.CostumeFramework, tested with v1.12.1) — includes UTOC Stream Emulator
 - **Unreal Essentials**
 - **p3rpc.essentials**
@@ -30,7 +30,7 @@ Extended Outfits for Persona 3 Reload (Episode Aigis patch) stopped loading its 
 
 ### Step 1: Install the original Extended Outfits mod
 
-Download and install **Extended Outfits by Saitsu** from GameBanana: https://gamebanana.com/mods/497730
+Download and install **Extended Outfits by Saitsu, Tekka, DniweTamp** from GameBanana: https://gamebanana.com/mods/497730
 
 Install it to `Mods\p3r.skins.extendedoutfits\`. Keep it unmodified.
 
@@ -56,7 +56,7 @@ Copy these folders:
 Also copy the top-level `ModConfig.json`:
 - `ModConfig.json` → `Mods\p3r.skins.extendedoutfits\ModConfig.json`
 
-Keep Saitsu's original `.utoc`/.ucas/.pak archive files unchanged — do not delete, rename, or modify them. The `config.yaml` files only reference mesh paths; they don't replace the archives.
+Keep Saitsu, Tekka, DniweTamp's original `.utoc`/.ucas/.pak archive files unchanged — do not delete, rename, or modify them. The `config.yaml` files only reference mesh paths; they don't replace the archives.
 
 ### Step 4: Enable the mod
 
@@ -104,8 +104,8 @@ p3rpc.essentials
 
 ## License notice
 
-This repo contains **none** of Saitsu's Extended Outfits mod files (CC BY-NC-ND 4.0). The `config.yaml` files are original works that reference game mesh paths — they do not include, modify, or distribute any of Saitsu's assets. This repo is not affiliated with or endorsed by Saitsu. **No derivative works of Saitsu's mod are created or distributed.**
+This repo contains **none** of Saitsu, Tekka, DniweTamp's Extended Outfits mod files (CC BY-NC-ND 4.0). The `config.yaml` files are original works that reference game mesh paths — they do not include, modify, or distribute any of Saitsu, Tekka, DniweTamp's assets. This repo is not affiliated with or endorsed by Saitsu, Tekka, DniweTamp. **No derivative works of Saitsu, Tekka, DniweTamp's mod are created or distributed.**
 
 ## Disclaimer
 
-This software is free to use. No paid access. This repository is not affiliated with or endorsed by Saitsu.
+This software is free to use. No paid access. This repository is not affiliated with or endorsed by Saitsu, Tekka, DniweTamp.
