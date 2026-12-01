@@ -1,0 +1,81 @@
+# Extended Outfits - Yukari Fix (config.yaml for Costume Framework)
+
+> **Credits:** The Extended Outfits mod is by Saitsu, linked at https://gamebanana.com/mods/497730, licensed CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). This repo contains none of that mod's files — no `.utoc`, `.ucas`, `.pak`, `.uasset`, `.uexp`, or `.ubulk` files are included. This repo is not affiliated with or endorsed by Saitsu.
+
+## What it is
+
+Extended Outfits for Persona 3 Reload (Episode Aigis patch) stopped loading its Yukari outfits after the game was updated to Episode Aigis. This repo provides `config.yaml` files for Costume Framework that re-register the working Yukari outfits with their correct mesh paths, without modifying Saitsu's original mod archives.
+
+## Requirements
+
+- The original **Extended Outfits** mod by Saitsu, installed unmodified from GameBanana (https://gamebanana.com/mods/497730)
+- **Costume Framework** by RyoTune (https://github.com/RyoTune/P3R.CostumeFramework, tested with v1.12.1, unpatched) — includes UTOC Stream Emulator
+- **Unreal Essentials**
+- **p3rpc.essentials**
+- **FileEmulationFramework**
+
+## Install steps
+
+### Step 1: Install the original Extended Outfits mod
+
+Download and install **Extended Outfits by Saitsu** from GameBanana: https://gamebanana.com/mods/497730
+
+Install it to `Mods\p3r.skins.extendedoutfits\`. Keep it unmodified.
+
+### Step 2: Install required dependencies
+
+Install these via Reloaded-II:
+- **P3R.CostumeFramework** by RyoTune (v1.12.1, unpatched)
+- **Unreal Essentials** (includes UTOC Stream Emulator)
+- **p3rpc.essentials**
+- **FileEmulationFramework**
+
+### Step 3: Copy config.yaml files into the original mod
+
+Copy the config.yaml files from this repo's `ModFolder/p3r.skins.extendedoutfits/` into your installed original mod at:
+
+`Mods\p3r.skins.extendedoutfits\UnrealEssentials\P3R\Content\Costumes\`
+
+Copy these folders:
+- `Yukari/EO_Apron/config.yaml` → `Mods\p3r.skins.extendedoutfits\UnrealEssentials\P3R\Content\Costumes\Yukari\EO_Apron\config.yaml`
+- `Yukari/EO_355/config.yaml` → `Mods\p3r.skins.extendedoutfits\UnrealEssentials\P3R\Content\Costumes\Yukari\EO_355\config.yaml`
+- `Yukari/EO_356/config.yaml` → `Mods\p3r.skins.extendedoutfits\UnrealEssentials\P3R\Content\Costumes\Yukari\EO_356\config.yaml`
+
+Keep Saitsu's original `.utoc`/.ucas/.pak archive files unchanged — do not delete, rename, or modify them. The `config.yaml` files only reference mesh paths; they don't replace the archives.
+
+### Step 4: Enable the mod
+
+In Reloaded-II, enable `p3r.skins.extendedoutfits`.
+
+### Step 5: Load order
+
+`p3r.skins.extendedoutfits` must load after `P3R.CostumeFramework` and `UnrealEssentials`:
+
+```
+p3rpc.essentials
+→ UnrealEssentials (includes UTOC Stream Emulator)
+→ FileEmulationFramework
+→ P3R.CostumeFramework
+→ p3r.skins.extendedoutfits
+```
+
+## Verified costumes
+
+| Costume | Folder | Mesh path |
+|---------|--------|-----------|
+| Yukari — Dorm Kitchen Apron | `Yukari/EO_Apron` | `/Game/Xrd777/Characters/Player/PC0002/Models/SK_PC0002_C159.uasset` |
+| Yukari — Hotel Yukata | `Yukari/EO_355` | `/Game/Xrd777/Characters/Player/PC0002/Models/SK_PC0002_C355.uasset` |
+| Yukari — Summer Festival Yukata | `Yukari/EO_356` | `/Game/Xrd777/Characters/Player/PC0002/Models/SK_PC0002_C356.uasset` |
+
+## Not included
+
+- **Player EO_304, EO_305, EO_307** — broken meshes (no texture, falls back to default uniform, crashes respectively). Excluded entirely.
+- **Mitsuru, Akihiko, Aigis, Ken, Koromaru, Metis** — untested, not included.
+
+## License notice
+
+This repo contains **none** of Saitsu's Extended Outfits mod files (CC BY-NC-ND 4.0). The `config.yaml` files are original works that reference game mesh paths — they do not include, modify, or distribute any of Saitsu's assets. This repo is not affiliated with or endorsed by Saitsu. **No derivative works of Saitsu's mod are created or distributed.**
+
+## Disclaimer
+
+This software is free to use. No paid access. This repository is not affiliated with or endorsed by Saitsu.
