@@ -1,10 +1,18 @@
-# Extended Outfits - Yukari Fix (config.yaml for Costume Framework)
+# p3r-extended-outfits-yukari
+
+![Persona 3 Reload](https://img.shields.io/badge/persona_3_reload-f7768e?style=flat-square&labelColor=1a1b26&logo=playstation&logoColor=white)
+![Reloaded-II](https://img.shields.io/badge/reloaded_ii-7aa2f7?style=flat-square&labelColor=1a1b26&logo=github&logoColor=white)
+![Costume Framework](https://img.shields.io/badge/costume_framework-7dcfff?style=flat-square&labelColor=1a1b26&logo=unrealengine&logoColor=white)
+![YAML](https://img.shields.io/badge/yaml-CB171E?style=flat-square&labelColor=1a1b26&logo=yaml&logoColor=white)
+![License](https://img.shields.io/badge/license-CC_BY--NC--ND_4.0-f7768e?style=flat-square&labelColor=1a1b26)
+
+Config.yaml overlay for **P3R.CostumeFramework** that re-registers working Yukari outfits from Extended Outfits after the Episode Aigis update.
 
 ## Credits
 
 **Original mod:** Extended Outfits is developed by Saitsu, Tekka, DniweTamp. Source: <https://gamebanana.com/mods/497730>, licensed CC BY-NC-ND 4.0. This repo contains none of that mod's files — no `.utoc`, `.ucas`, `.pak`, `.uasset`, `.uexp`, or `.ubulk` files are included. This repo is not affiliated with or endorsed by Saitsu, Tekka, DniweTamp.
 
-**Overlay config:** Config.yaml files for Costume Framework overlay implemented directly with Hermes Agent (Nous Research), powered by **nvidia/nemotron-3.5-super-vl-120b-a12b** (provider: NVIDIA).
+**Overlay config:** Config.yaml files for Costume Framework overlay implemented with AI-assisted development (Hermes Agent, Nous Research).
 
 **Asset reference:** Outfit names and mesh paths verified using the [Amicitia Wiki — P3R/Player/PC0002](https://amicitia.miraheze.org/wiki/Persona_3_Reload/Player/PC0002).
 
@@ -34,51 +42,51 @@ This is a **workaround**, not a replacement. Costume Framework registers new cos
 
 ## Install steps
 
-### Step 1: Install the original Extended Outfits mod
+1. **Install the original Extended Outfits mod**
 
-Download and install **Extended Outfits by Saitsu, Tekka, DniweTamp** from GameBanana: https://gamebanana.com/mods/497730
+   Download and install **Extended Outfits by Saitsu, Tekka, DniweTamp** from GameBanana: https://gamebanana.com/mods/497730
 
-Install it to `Mods\p3r.skins.extendedoutfits\`. Keep it unmodified.
+   Install it to `Mods\p3r.skins.extendedoutfits\`. Keep it unmodified.
 
-### Step 2: Install required dependencies
+2. **Install required dependencies**
 
-Install these via Reloaded-II:
-- **P3R.CostumeFramework** by RyoTune (v1.12.1, unpatched)
-- **Unreal Essentials** (includes UTOC Stream Emulator)
-- **p3rpc.essentials**
-- **FileEmulationFramework**
+   Install these via Reloaded-II:
+   - **P3R.CostumeFramework** by RyoTune (v1.12.1, unpatched)
+   - **Unreal Essentials** (includes UTOC Stream Emulator)
+   - **p3rpc.essentials**
+   - **FileEmulationFramework**
 
-### Step 3: Copy config.yaml files and ModConfig.json into the original mod
+3. **Copy config.yaml files and ModConfig.json into the original mod**
 
-Copy the config.yaml files and ModConfig.json from this repo's `ModFolder/p3r.skins.extendedoutfits/` into your installed original mod at:
+   Copy the config.yaml files and ModConfig.json from this repo's `ModFolder/p3r.skins.extendedoutfits/` into your installed original mod at:
 
-`Mods\p3r.skins.extendedoutfits\UnrealEssentials\P3R\Content\Costumes\`
+   `Mods\p3r.skins.extendedoutfits\UnrealEssentials\P3R\Content\Costumes\`
 
-Copy these folders:
-- `Yukari/EO_Apron/config.yaml` → `Mods\p3r.skins.extendedoutfits\UnrealEssentials\P3R\Content\Costumes\Yukari\EO_Apron\config.yaml`
-- `Yukari/EO_355/config.yaml` → `Mods\p3r.skins.extendedoutfits\UnrealEssentials\P3R\Content\Costumes\Yukari\EO_355\config.yaml`
-- `Yukari/EO_356/config.yaml` → `Mods\p3r.skins.extendedoutfits\UnrealEssentials\P3R\Content\Costumes\Yukari\EO_356\config.yaml`
+   Copy these folders:
+   - `Yukari/EO_Apron/config.yaml` → `Mods\p3r.skins.extendedoutfits\UnrealEssentials\P3R\Content\Costumes\Yukari\EO_Apron\config.yaml`
+   - `Yukari/EO_355/config.yaml` → `Mods\p3r.skins.extendedoutfits\UnrealEssentials\P3R\Content\Costumes\Yukari\EO_355\config.yaml`
+   - `Yukari/EO_356/config.yaml` → `Mods\p3r.skins.extendedoutfits\UnrealEssentials\P3R\Content\Costumes\Yukari\EO_356\config.yaml`
 
-Also copy the top-level `ModConfig.json`:
-- `ModConfig.json` → `Mods\p3r.skins.extendedoutfits\ModConfig.json`
+   Also copy the top-level `ModConfig.json`:
+   - `ModConfig.json` → `Mods\p3r.skins.extendedoutfits\ModConfig.json`
 
-Keep Saitsu, Tekka, DniweTamp's original `.utoc`/.ucas/.pak archive files unchanged — do not delete, rename, or modify them. The `config.yaml` files only reference mesh paths; they don't replace the archives.
+   Keep Saitsu, Tekka, DniweTamp's original `.utoc`/.ucas/.pak archive files unchanged — do not delete, rename, or modify them. The `config.yaml` files only reference mesh paths; they don't replace the archives.
 
-### Step 4: Enable the mod
+4. **Enable the mod**
 
-In Reloaded-II, enable `p3r.skins.extendedoutfits`.
+   In Reloaded-II, enable `p3r.skins.extendedoutfits`.
 
-### Step 5: Load order
+5. **Load order**
 
-`p3r.skins.extendedoutfits` must load after `P3R.CostumeFramework` and `UnrealEssentials`:
+   `p3r.skins.extendedoutfits` must load after `P3R.CostumeFramework` and `UnrealEssentials`:
 
-```
-p3rpc.essentials
-→ UnrealEssentials (includes UTOC Stream Emulator)
-→ FileEmulationFramework
-→ P3R.CostumeFramework
-→ p3r.skins.extendedoutfits
-```
+   ```
+   p3rpc.essentials
+   → UnrealEssentials (includes UTOC Stream Emulator)
+   → FileEmulationFramework
+   → P3R.CostumeFramework
+   → p3r.skins.extendedoutfits
+   ```
 
 ## Verified costumes
 
@@ -88,7 +96,7 @@ p3rpc.essentials
 | Yukari — Hotel Yukata | `Yukari/EO_355` | `/Game/Xrd777/Characters/Player/PC0002/Models/SK_PC0002_C355.uasset` |
 | Yukari — Summer Festival Yukata | `Yukari/EO_356` | `/Game/Xrd777/Characters/Player/PC0002/Models/SK_PC0002_C356.uasset` |
 
-## In-game screenshot
+## In-game screenshots
 
 ### Yukari Dorm Kitchen Apron
 
@@ -104,7 +112,7 @@ p3rpc.essentials
 
 ### Full costume menu
 
-![Full costume menu screenshot](https://github.com/EggY0lk/p3r-extended-outfits-yukari/blob/master/screenshots/yukari-costume-menu.png)
+![Full costume menu screenshot](https://raw.githubusercontent.com/EggY0lk/p3r-extended-outfits-yukari/master/screenshots/yukari-costume-menu.png)
 
 **Note:** Summer Festival Yukata (C356) appears visually identical to Shrine Festival Yukata (C156) for the author — both show the same mesh in-game. This may indicate C356 shares the same visual as C156 or they overlap. (C156 is Shrine Festival Yukata; C159 is Dorm Apron.)
 
@@ -120,8 +128,8 @@ The `ModConfig.json` in this repo differs from Saitsu's original `p3r.skins.exte
 2. **`ModDependencies` entries** — Added `p3rpc.skins.universalskeletonfix`, `BGME.BattleThemes`, `BGME.Framework.API`, `BGME.Framework.P3R`, `p3rpc.asyncassetloader`, `p3rpc.nativetypes`, `Ryo.Reloaded`, `Unreal.UE4SS.Reloaded`, `Unreal.AtlusScript.Reloaded`, `Unreal.ObjectsEmitter.Reloaded`, `UE.Toolkit.Reloaded`, `SharedScans.Reloaded`, `P3R.UEToolkit` — listed for completeness/mod compatibility.
 
 3. **`IgnoreRegexes` and `IncludeRegexes`** — Added to control which files are loaded:
-   - `IgnoreRegexes: [".*\\.json"]` — ignores all JSON files by default
-   - `IncludeRegexes: ["\\.deps\\.json", "\\.runtimeconfig\\.json", "ModConfig\\.json"]` — explicitly allows these JSON files through
+   - `IgnoreRegexes: [".*\.json"]` — ignores all JSON files by default
+   - `IncludeRegexes: ["\.deps\.json", "\.runtimeconfig\.json", "ModConfig\.json"]` — explicitly allows these JSON files through
 
 All other fields (ModId, ModName, ModAuthor, ModVersion, ModDescription, ModIcon, Tags, CanUnload, HasExports, IsLibrary, ReleaseMetadataFileName, PluginData.GameBanana, SupportedAppId, ProjectUrl) remain unchanged from Saitsu's original.
 
